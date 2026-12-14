@@ -1,0 +1,4 @@
+SHEET 3 WALKTHROUGH REPRODUCTION
+Study-hour mean: 2.8125
+Quiz-mark mean: 64.75
+Dot product of first three paired values: 224.0
